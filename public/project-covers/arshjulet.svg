@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760">
+  <rect width="1280" height="760" fill="#0B0B0D"/>
+  <path d="M0 610 L1280 330" stroke="#E7352C" stroke-width="18"/>
+  <path d="M116 92 H1164 V668 H116 Z" fill="#141416" stroke="#34343A" stroke-width="2"/>
+  <g opacity="0.55" stroke="#F4F1EA" stroke-width="2">
+    <circle cx="640" cy="380" r="214" fill="none"/>
+    <circle cx="640" cy="380" r="144" fill="none"/>
+    <circle cx="640" cy="380" r="74" fill="none"/>
+    <path d="M640 132 V628M392 380H888M464 204L816 556M816 204L464 556"/>
+  </g>
+  <g fill="#E7352C">
+    <circle cx="640" cy="166" r="10"/>
+    <circle cx="854" cy="380" r="10"/>
+    <circle cx="640" cy="594" r="10"/>
+    <circle cx="426" cy="380" r="10"/>
+  </g>
+  <text x="154" y="164" fill="#E7352C" font-family="IBM Plex Mono, Consolas, monospace" font-size="22" font-weight="700" letter-spacing="5">PLANERING / CANVAS / WEBBAPP</text>
+  <text x="154" y="620" fill="#F4F1EA" font-family="Arial Black, Arial, sans-serif" font-size="96" font-weight="900">ÅRSHJULET</text>
+  <text x="158" y="662" fill="#9C9C9C" font-family="Arial, sans-serif" font-size="28">Tillfällig cover tills riktig bild läggs in.</text>
+</svg>

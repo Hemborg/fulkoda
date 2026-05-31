@@ -1,0 +1,12 @@
+<svg width="671" height="170" viewBox="0 0 671 170" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">fulkoda wordmark</title>
+  <desc id="desc">The fulkoda wordmark in warm white with a red square full stop on a transparent background.</desc>
+  <defs>
+    <linearGradient id="fulkodaWarmWhite" x1="0" y1="0" x2="0" y2="1" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F1EBDD"/>
+    </linearGradient>
+  </defs>
+  <text x="0" y="132" fill="url(#fulkodaWarmWhite)" font-family="Montserrat, Arial Black, Arial, sans-serif" font-size="156" font-weight="900" letter-spacing="-0.045em">fulkoda</text>
+  <rect x="608" y="98" width="37" height="37" fill="#FF321F"/>
+</svg>

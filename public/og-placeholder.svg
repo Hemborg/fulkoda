@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#080808"/>
+  <path d="M0 492 L1200 210" stroke="#E7352C" stroke-width="16"/>
+  <path d="M140 120 H1060 V510 H140 Z" fill="none" stroke="#2A2A2D" stroke-width="2"/>
+  <path d="M170 150 H1030 V480 H170 Z" fill="#141416" fill-opacity="0.72" stroke="#3A3A40"/>
+  <image href="/fulkoda-icon-transparent.svg" x="170" y="188" width="190" height="190" preserveAspectRatio="xMidYMid meet"/>
+  <image href="/fulkoda-wordmark.svg" x="380" y="220" width="520" height="132" preserveAspectRatio="xMinYMid meet"/>
+  <text x="384" y="410" fill="#9C9C9C" font-family="Arial, sans-serif" font-size="34">Ful kod. Snygga byggen.</text>
+</svg>
